@@ -19,20 +19,26 @@ profiles:
     content: aashwin.md
     image_circular: false
 
-  # George
+  # Giorgio
   - align: right
+    image: giorgio_pic.jpeg
+    content: giorgio.md
+    image_circular: false
+
+  # George
+  - align: left
     #  image: gfagan_pic.jpg
     content: george.md
   #  image_circular: false
 
   # Marco
-  - align: left
+  - align: right
     image: marco_pic.jpg
     content: marco.md
     image_circular: false
 
   # Aditya
-  - align: right
+  - align: left
     image: aditya_pic.jpeg
     content: aditya.md
     image_circular: false

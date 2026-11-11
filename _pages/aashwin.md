@@ -6,5 +6,5 @@ I am a postdoctoral researcher, and I have been with the Cooperstein group since
 <div class="person-links">
   <span>📍 MIST M320</span>
   <a href="mailto:abasnet@tamu.edu">✉️ Email</a>
-  <a href="https://inspirehep.net/authors/1802068" target="_blank">🔗 INSPIRE</a>
+  <a href="https://inspirehep.net/authors/1802068" target="_blank">🔗 InspireHEP</a>
 </div>
