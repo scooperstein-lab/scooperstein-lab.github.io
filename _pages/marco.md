@@ -5,6 +5,6 @@ I am Marco Baessler, a 3rd-year PhD student in the group currently deep-diving i
 When I am not using dual degrees in physics and mathematics from the University of Virginia to decode the universe, you can usually find me out on the water maintaining a dangerously quick kayak tempo.
 
 <div class="person-links">
-  <span>📍 CERN</span>
+  <span>📍 CERN B32/3-A19</span>
   <a href="mailto:wwx@tamu.edu">✉️ Email</a>
 </div>
