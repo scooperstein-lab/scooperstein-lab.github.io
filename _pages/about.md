@@ -36,6 +36,12 @@ The Cooperstein Lab at Texas A&M University, led by Stephane Cooperstein, studie
     <a href="https://www.google.com/maps/search/?api=1&query=Mitchell+Physics+Building+College+Station+TX" target="_blank">📍 View on map</a>
   </div>
   <div style="flex:1; min-width:220px; border-left:4px solid var(--global-theme-color, #B509AC); padding-left:1rem;">
+    <div style="font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; opacity:0.65;">Email</div>
+    <div style="font-size:1.15rem; font-weight:600; margin:0.2rem 0;">Stephane Cooperstein</div>
+    <div>scooperstein@tamu.edu</div>
+    <a href="mailto:scooperstein@tamu.edu">✉️ Send an email</a>
+  </div>
+  <div style="flex:1; min-width:220px; border-left:4px solid var(--global-theme-color, #B509AC); padding-left:1rem;">
     <div style="font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em; opacity:0.65;">Mailing address</div>
     <div style="margin-top:0.2rem;">Department of Physics and Astronomy</div>
     <div>578 University Drive</div>
