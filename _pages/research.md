@@ -1,6 +1,6 @@
 ---
 layout: page
-title: research
+title: Research
 permalink: /research/
 description: Studying the Higgs boson with the CMS experiment at the Large Hadron Collider.
 nav: true

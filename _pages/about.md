@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Department of Physics and Astronomy, <a href='https://www.tamu.edu'>Texas A&M University</a>
 
@@ -23,10 +23,6 @@ announcements:
 #  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
 #  limit: 3 # leave blank to include all the blog posts
 ---
-
-<div style="background:#fff3cd; color:#664d03; padding:1rem; border-radius:8px; text-align:center; font-size:1.5rem; font-weight:bold;">
-  🚧 Site under construction. Check back soon! 🚧
-</div>
 
 The Cooperstein Lab at Texas A&M University, led by Stephane Cooperstein, studies the Higgs boson with proton–proton collision data from the Large Hadron Collider (LHC) at CERN. We focus on two rare processes: Higgs boson pair production in the four-bottom-quark final state ($$\mathrm{HH} \to 4\mathrm{b}$$), which directly probes the Higgs self-interaction and the shape of the Higgs potential, and the Higgs decay to muons ($$\mathrm{H} \to \mu^+\mu^-$$), which tests whether the Higgs gives mass to second-generation particles as it does to the third. To learn more, see our [people](/people/) page or get in touch.
 
